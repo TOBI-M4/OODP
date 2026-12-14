@@ -1,0 +1,34 @@
+package week2;
+
+//Hybrid Inheritance
+interface Flyable {
+ void fly();
+}
+
+class Animals {
+   void eat() {
+     System.out.println("Animal is eating.");
+ }
+}
+
+class Bird extends Animals implements Flyable {
+ @Override
+ public void fly() {
+     System.out.println("Bird is flying.");
+ }
+}
+
+class Eagle extends Animals implements Flyable {
+ @Override
+ public void fly() {
+     System.out.println("Eagle is soaring high.");
+ }
+}
+
+public class Q4 {
+ public static void main(String[] args) {
+     Eagle eagle = new Eagle();
+     eagle.eat();
+     eagle.fly();
+ }
+}
